@@ -4,6 +4,12 @@
 --><a href="https://discord.gg/bellingcat"><img alt="Discord logo: Join our community" src="https://img.shields.io/badge/Join%20our%20community-%20?style=for-the-badge&logo=discord&logoColor=%23fff&color=%235865F2"></a><!--
 --><a href="https://colab.research.google.com/github/Bellingcat/ShadowFinder/blob/main/ShadowFinderColab.ipynb"><img alt="Colab icon: Try it on Colab" src="https://img.shields.io/badge/Try%20it%20on%20Colab-%20?style=for-the-badge&logo=googlecolab&logoColor=fff&logoSize=auto&color=e8710a"></a>
 
+> [!TIP]
+> kluter has built an [excellent version](https://github.com/kluter/ShadowFinder-Web) of this idea. It's available as a [Web App](https://kluter.github.io/ShadowFinder-Web/) that runs in the client. We really recommend you check it out!
+>
+> <a href="https://kluter.github.io/ShadowFinder-Web/"><img width="2688" height="1638" alt="Screen Shot 2026-12-10 at 17 34 38" src="https://github.com/user-attachments/assets/531a69c9-5738-4080-add5-fd1b4731c3a0" /></a>
+
+
 A lightweight tool and Google Colab notebook for estimating the points on the Earth's surface where a shadow of a particular length could occur, for geolocation purposes.
 
 Using an object's height, the length of its shadow, the date and the time, ShadowFinder estimates the possible locations where that shadow could occur. These possible locations are shown as a bright band on a map of the Earth:
